@@ -56,7 +56,7 @@ Get `client_id` and `client_secret` first, the key is write two routes `/auth/bt
 This route only redirect user to authorizationURL with required params, you only need do this:
 
 ```js
-const qs = require('querystring)
+const qs = require('querystring')
 
 router.get('/auth/btcc', ctx => {
   const params = {
